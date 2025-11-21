@@ -1,0 +1,7 @@
+C:/Users/JOHN CARL RAMIREZ/Downloads/Coding/DNAAnalyzer/build/CMakeFiles/dna_analyzer.dir
+C:/Users/JOHN CARL RAMIREZ/Downloads/Coding/DNAAnalyzer/build/CMakeFiles/edit_cache.dir
+C:/Users/JOHN CARL RAMIREZ/Downloads/Coding/DNAAnalyzer/build/CMakeFiles/rebuild_cache.dir
+C:/Users/JOHN CARL RAMIREZ/Downloads/Coding/DNAAnalyzer/build/CMakeFiles/list_install_components.dir
+C:/Users/JOHN CARL RAMIREZ/Downloads/Coding/DNAAnalyzer/build/CMakeFiles/install.dir
+C:/Users/JOHN CARL RAMIREZ/Downloads/Coding/DNAAnalyzer/build/CMakeFiles/install/local.dir
+C:/Users/JOHN CARL RAMIREZ/Downloads/Coding/DNAAnalyzer/build/CMakeFiles/install/strip.dir
