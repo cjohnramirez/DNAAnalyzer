@@ -12,8 +12,7 @@ A sophisticated C++ implementation using finite and pushdown automata for DNA/RN
 - **Approximate Matching**: Fuzzy search with configurable edit distance
 - **Known Motif Detection**: Search for biological motifs (TATA box, CAAT box, GC box, Kozak sequence, Poly-A signal)
 - **Pushdown Automaton Search**: Stack-based pattern recognition for palindromic sequences and nested structures
-- **GC Content Analysis**: Calculate and visualize GC content with interpretation
-- **Sequence Statistics**: Comprehensive nucleotide composition analysis
+- **Sequence Statistics**: Comprehensive nucleotide composition analysis, GC content, and motifs
 
 ### Technical Features
 - Finite State Automaton (FSA) for exact pattern matching
@@ -114,10 +113,9 @@ Enter DNA/RNA sequence: ATGCATGCTAGCTAGCTAGC
 │ 1. Exact Pattern Matching           │
 │ 2. Approximate Matching             │
 │ 3. Known Motif Search               │
-│ 4. GC Content Analysis              │
-│ 5. Sequence Statistics              │
-│ 6. Pushdown Automaton Search        │
-│ 7. Load New Sequence                │
+│ 4. Sequence Statistics              │
+│ 5. Pushdown Automaton Search        │
+│ 6. Load New Sequence                │
 │ 0. Exit                             │
 └─────────────────────────────────────┘
 
@@ -156,7 +154,9 @@ Pre-configured patterns for common biological motifs:
 - **Kozak Sequence** (GCCACCATGG): Translation initiation
 - **Poly-A Signal** (AATAAA): mRNA processing
 
-### 4. GC Content Analysis
+### 5. Sequence Statistics
+Provides complete nucleotide composition and identifies sequence type (DNA/RNA).
+
 Calculates the percentage of Guanine and Cytosine bases.
 
 **Interpretation**:
@@ -164,8 +164,7 @@ Calculates the percentage of Guanine and Cytosine bases.
 - 40-60%: Balanced
 - >60%: GC-rich region
 
-### 5. Sequence Statistics
-Provides complete nucleotide composition and identifies sequence type (DNA/RNA).
+Alongside motif searching
 
 ### 6. Pushdown Automaton Search
 Uses stack-based automaton for:
